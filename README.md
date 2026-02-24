@@ -142,7 +142,7 @@ MarsEscape.swiftpm/
 
 ## 👤 Author
 
-**Anish Kumar & Divy**  
+**Divyanshu Singh**  
 Built with ❤️ using Swift Playgrounds.
 
 ---
